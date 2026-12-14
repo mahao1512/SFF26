@@ -1,0 +1,8 @@
+{
+  "studentId": "uuid-v4",
+  "studentName": "Minh Anh",
+  "avatar": "bee",
+  "imageData": "data:image/jpeg;base64,...",
+  "votes": 0,
+  "voters": ["voter_id_1", "voter_id_2"] // Chống vote trùng lặp
+}

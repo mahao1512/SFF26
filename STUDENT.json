@@ -1,0 +1,9 @@
+{
+  "id": "uuid-v4",
+  "socketId": "socket_xyz789",
+  "name": "Minh Anh",
+  "avatar": "bee", // bee, bear, bunny, cat, chick, fox, frog, panda
+  "hasSubmitted": false,
+  "votedCount": 0,
+  "hasFinishedVoting": false
+}

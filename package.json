@@ -1,0 +1,14 @@
+{
+  "name": "draw-vote-classroom",
+  "version": "1.0.0",
+  "description": "Ứng dụng vẽ và bình chọn tương tác lớp học chạy cục bộ (Localhost / mạng LAN)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.1"
+  }
+}
